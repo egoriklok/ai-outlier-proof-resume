@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NordHomes → Битрикс24: 14 из 14 сценариев | Егор Локтионов</title>
+<meta name="description" content="Кейс Егора Локтионова: как проверили передачу заявок с сайта NordHomes в Битрикс24 на 14 сценариях, без заявлений о росте продаж.">
+<style>
+:root{color-scheme:light;--bg:#f4f6fb;--paper:#fff;--ink:#17243a;--sub:#43536a;--line:#cbd5e1;--accent:#1746ac}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,sans-serif}
+main{width:min(100% - 2rem,49rem);margin:2rem auto 4rem}nav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+a{color:var(--accent);text-underline-offset:.2em}a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+header,section{background:var(--paper);border:1px solid var(--line);border-radius:1rem;padding:clamp(1.15rem,4vw,2.1rem);margin:0 0 1rem}
+h1,h2,p{margin:0 0 .75rem}h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.12;letter-spacing:-.035em}h2{font-size:1.25rem;line-height:1.3}
+.eyebrow{font-weight:700;color:var(--accent);letter-spacing:.065em;font-size:.81rem;text-transform:uppercase}.meta{color:var(--sub)}
+.score{display:inline-block;font-size:clamp(2rem,7vw,3.8rem);font-weight:800;line-height:1;color:var(--accent);margin:.35rem 0 .55rem}
+ul{padding-left:1.25rem;margin:.5rem 0 0}li+li{margin-top:.45rem}section>:last-child,header>:last-child{margin-bottom:0}
+.flow{color:var(--sub);font-weight:600}footer{color:var(--sub);font-size:.875rem}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Навигация"><a href="../../">← Портфолио Егора Локтионова</a><a href="#english" lang="en">English summary ↓</a></nav>
+<header id="top">
+<p class="eyebrow">Кейс · CRM и автоматизация</p>
+<h1>NordHomes: от формы на сайте до заявки в Битрикс24</h1>
+<p class="meta">Егор Локтионов · Техническая приёмка, 28 ноября 2026 года</p>
+<p class="score">14 из 14</p>
+<p>Во всех согласованных сценариях одно тестовое обращение с сайта создало одну отдельную карточку лида в Битрикс24. Данные в карточке сверили с отправленными.</p>
+</header>
+<section>
+<h2>Задача</h2>
+<p>Проверить, что заявки с карточек домов и из сценариев консультации доходят до CRM. Сообщение «Заявка получена» на сайте само по себе этого не подтверждает.</p>
+<p class="flow">Форма на сайте → приём обращения → карточка лида → сверка в CRM</p>
+</section>
+<section>
+<h2>Моя роль</h2>
+<p>Я задал критерии приёмки, согласовал объём проверки и координировал работу с ИИ-инструментами. Аврора отправляла помеченные тестовые заявки и проверяла карточки в Битрикс24, Codex помогал диагностировать сбои на стороне сайта. Я определил, что засчитывать как результат: не успешный клик, а отдельную запись в CRM с правильными данными.</p>
+</section>
+<section>
+<h2>Как проверяли</h2>
+<ul>
+<li>Отмечали каждую тестовую заявку уникальной меткой, чтобы сопоставить форму и карточку в CRM.</li>
+<li>Если подтверждение терялось, сначала искали исходную заявку в журнале приёма и в CRM, а не отправляли её повторно вслепую.</li>
+<li>В одном из последних сценариев недоступный каталог блокировал переход к форме консультации. После восстановления маршрута прошли форму на сайте и отдельно подтвердили, что лид появился в CRM.</li>
+</ul>
+</section>
+<section>
+<h2>Что доказывает результат</h2>
+<p>На дату проверки согласованные формы передавали тестовые заявки в Битрикс24 без дублей в принятых сценариях. Это техническая приёмка, а не показатель рекламных конверсий, продаж или окупаемости.</p>
+</section>
+<section id="english" lang="en">
+<h2>English summary</h2>
+<p>I defined the acceptance criteria and coordinated end-to-end testing of the NordHomes website-to-Bitrix24 integration. With Aurora handling tagged submissions and CRM readback, and Codex helping diagnose site issues, we verified <strong>14 out of 14</strong> agreed scenarios on November 28, 2026. Each accepted submission produced one distinct CRM lead with matching field values. This demonstrates technical acceptance, not sales or advertising performance.</p>
+</section>
+<footer>Публичная версия кейса без персональных данных и внутренних записей CRM. <a href="#top">Наверх ↑</a></footer>
+</main>
+</body>
+</html>
